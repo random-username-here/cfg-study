@@ -1,0 +1,5 @@
+{start, head},
+{head, mid},
+{mid, cond},
+{cond, head},
+{cond, end}
